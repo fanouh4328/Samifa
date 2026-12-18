@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://ct10v0f6ymvh1"]
+
+[ext_resource type="Script" uid="uid://diee2iq7d7s6v" path="res://scripts/lieu.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/joueur.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/pnj.tscn" id="3"]
+[ext_resource type="Script" uid="uid://bd5bh7isatm30" path="res://scripts/sortie.gd" id="3_baqls"]
+[ext_resource type="PackedScene" path="res://scenes/borne.tscn" id="5"]
+
+[node name="LieuArchives" type="Node2D" unique_id=2021011120]
+script = ExtResource("1")
+nom_lieu = "archives"
+titre = "La Salle des archives"
+couleur_fond = Color(0.839, 0.918, 0.949, 1)
+minijeu_scene = "res://scenes/minijeux/minijeu_tampon.tscn"
+minijeu_nom = "tampon_fiches"
+dialogue_succes = "archives_succes_soatia"
+
+[node name="Depart" type="Marker2D" parent="." unique_id=285207353]
+position = Vector2(640, 540)
+
+[node name="Retour" type="Area2D" parent="." unique_id=89068514]
+position = Vector2(640, 664)
+script = ExtResource("3_baqls")
+destination = "res://scenes/lieu_3_cafeteria.tscn"
+point_arrivee = "Depart"
+drapeau_requis = "archives_succes_soatia_vu"
+libelle = "Retour à la carte"
+taille = Vector2(260, 90)
+
+[node name="Forme2" type="CollisionShape2D" parent="Retour" unique_id=1532970253]
+
+[node name="PnjSoatia" parent="." unique_id=519516969 instance=ExtResource("3")]
+position = Vector2(380, 300)
+nom_affiche = "Soatia"
+dialogue_id = "archives_intro_soatia"
+dialogue_apres = "archives_succes_soatia"
+dialogue_echec = "archives_echec_soatia"
+drapeau_apres = "minijeu_tampon_fiches_reussi"
+couleur = Color(0.18, 0.525, 0.671, 1)
+minijeu_scene = "res://scenes/minijeux/minijeu_tampon.tscn"
+minijeu_nom = "tampon_fiches"
+
+[node name="Borne" parent="." unique_id=1338672570 instance=ExtResource("5")]
+visible = false
+position = Vector2(920, 300)
+libelle = "Défi"
+
+[node name="Joueur" parent="." unique_id=2087530313 instance=ExtResource("2")]
+position = Vector2(640, 540)
