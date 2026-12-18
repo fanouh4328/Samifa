@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cufsxvpjrar7m"]
+
+[ext_resource type="Script" uid="uid://bd5bh7isatm30" path="res://scripts/sortie.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b3160kpk7ri4f" path="res://assets/images/Couloire.jpeg" id="2_hnb7y"]
+
+[node name="Sortie" type="Area2D" unique_id=1814033120]
+script = ExtResource("1")
+
+[node name="Forme2" type="CollisionShape2D" parent="." unique_id=988513002]
+visible = false
+
+[node name="Couloire" type="Sprite2D" parent="." unique_id=2115052903]
+position = Vector2(640, 359)
+scale = Vector2(0.9479166, 0.94973534)
+texture = ExtResource("2_hnb7y")

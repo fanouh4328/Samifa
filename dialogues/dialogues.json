@@ -1,0 +1,417 @@
+
+{
+  "carte_intro": {
+	"nom": "Narrateur",
+	"lignes": [
+	  {
+		"nom": "Narrateur",
+		"texte": "Bienvenue ! Trois lieux t'attendent : le Bureau, les Archives et la Cafétéria."
+	  },
+	  {
+		"nom": "Narrateur",
+		"texte": "Déplace-toi avec les flèches ou ZQSD. Appuie sur E pour parler ou agir."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Très bien, je vais commencer par le Bureau."
+	  },
+	  {
+		"nom": "Narrateur",
+		"texte": "Bonne exploration, docteure Fitia !"
+	  }
+	]
+  },
+
+  "bureau_intro_anjara": {
+	"nom": "Anjara",
+	"lignes": [
+	  {
+		"nom": "Anjara",
+		"texte": "Bonjour, docteure Fitia ! Avant de partir en vacances, j'aurais besoin de ton aide."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Bonjour Anjara ! Bien sûr, qu'est-ce qui se passe ?"
+	  },
+	  {
+		"nom": "Anjara",
+		"texte": "Ces dossiers sont mélangés. Certains doivent aller aux Archives, les autres dans la pile Urgent."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Je vois. Il faut donc les séparer correctement."
+	  },
+	  {
+		"nom": "Anjara",
+		"texte": "Exactement ! Peux-tu m'aider à les classer ?"
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Pas de problème, je vais m'en occuper."
+	  },
+	  {
+		"nom": "Anjara",
+		"texte": "Merci ! Je savais que je pouvais compter sur toi."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Je vais faire de mon mieux !"
+	  }
+	]
+  },
+
+  "bureau_succes_anjara": {
+	"nom": "Anjara",
+	"lignes": [
+	  {
+		"nom": "Anjara",
+		"texte": "Merci beaucoup, docteure Fitia ! Grâce à toi, les dossiers sont bien classés."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Avec plaisir ! J'espère que cela t'aidera."
+	  },
+	  {
+		"nom": "Anjara",
+		"texte": "Tu m'as vraiment rendu service."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Ce n'était pas si difficile finalement !"
+	  },
+	  {
+		"nom": "Anjara",
+		"texte": "Bon courage pour la suite de ta garde !"
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Merci Anjara, à bientôt !"
+	  }
+	]
+  },
+
+  "bureau_echec_anjara": {
+	"nom": "Anjara",
+	"lignes": [
+	  {
+		"nom": "Anjara",
+		"texte": "Ce n'est pas grave, docteure Fitia. Le tri dans l'urgence n'est jamais facile."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "J'ai dû me tromper quelque part. Je vais réessayer."
+	  },
+	  {
+		"nom": "Anjara",
+		"texte": "Rappelle-toi : les Archives à gauche, les Urgent à droite."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "D'accord, je ferai plus attention cette fois."
+	  },
+	  {
+		"nom": "Anjara",
+		"texte": "Courage ! Tu peux réessayer quand tu veux."
+	  }
+	]
+  },
+
+  "archives_intro_soatia": {
+	"nom": "Soatia",
+	"lignes": [
+	  {
+		"nom": "Soatia",
+		"texte": "Bienvenue dans la salle des archives, docteure Fitia. Ici, chaque fiche compte."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Bonjour Soatia ! Tu as besoin d'un coup de main ?"
+	  },
+	  {
+		"nom": "Soatia",
+		"texte": "Oui ! Certaines fiches sont correctes, d'autres contiennent des erreurs."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Et je dois vérifier lesquelles sont correctes ?"
+	  },
+	  {
+		"nom": "Soatia",
+		"texte": "Exactement. Les fiches vertes sont OK et les rouges sont fausses."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Je comprends. Je dois seulement tamponner les fiches OK."
+	  },
+	  {
+		"nom": "Soatia",
+		"texte": "C'est ça ! Fais bien attention avant de tamponner."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "D'accord, je suis prête."
+	  },
+	  {
+		"nom": "Soatia",
+		"texte": "Oh non ! Attends... Je ne trouve plus mon tampon !"
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Ton tampon ? Pas de panique, je vais le chercher dans les boîtes de la salle."
+	  },
+	  {
+		"nom": "Soatia",
+		"texte": "Vite ! Il faut le retrouver en moins de 20 secondes !"
+	  }
+	]
+  },
+
+  "archives_echec_tampon_perdu": {
+	"nom": "Soatia",
+	"lignes": [
+	  {
+		"nom": "Soatia",
+		"texte": "Le temps est écoulé ! Mon tampon est toujours introuvable..."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Désolée Soatia. Je vais chercher plus vite cette fois."
+	  },
+	  {
+		"nom": "Soatia",
+		"texte": "Merci Fitia. Regarde encore dans les boîtes, vite !"
+	  }
+	]
+  },
+
+  "archives_succes_soatia": {
+	"nom": "Soatia",
+	"lignes": [
+	  {
+		"nom": "Soatia",
+		"texte": "Excellent travail ! Tu as vérifié suffisamment de fiches correctement."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Merci ! J'ai essayé de ne pas faire d'erreurs."
+	  },
+	  {
+		"nom": "Soatia",
+		"texte": "Tu as été très attentive, bravo !"
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Je suis contente d'avoir pu t'aider."
+	  },
+	  {
+		"nom": "Soatia",
+		"texte": "Avant de partir, j'ai une dernière faveur à te demander."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Bien sûr Soatia, dis-moi ce que je peux faire."
+	  }
+	],
+	"pose_drapeau": "archives_succes_soatia_vu"
+  },
+
+  "archives_choix_anjara": {
+	"nom": "Soatia",
+	"lignes": [
+	  {
+		"nom": "Soatia",
+		"texte": "Pourrais-tu apporter ces fichiers à Anjara, au Bureau ? Elle les attend depuis ce matin."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Anjara attend ces fichiers ? Je peux m'en occuper."
+	  },
+	  {
+		"nom": "Soatia",
+		"texte": "C'est très important pour elle. Tu les lui portes ?"
+	  }
+	],
+	"choix": [
+	  {
+		"texte": "Oui, allons-y, je les apporte.",
+		"reponse": [
+		  {
+			"nom": "Soatia",
+			"texte": "Merci beaucoup Fitia ! Anjara sera très contente de les recevoir."
+		  },
+		  {
+			"nom": "Fitia",
+			"texte": "Je prends les fichiers et je pars tout de suite."
+		  }
+		],
+		"pose_drapeau": "mission_anjara"
+	  },
+	  {
+		"texte": "Non, je ne peux pas maintenant.",
+		"relancer": true,
+		"reponse": [
+		  {
+			"nom": "Soatia",
+			"texte": "S'il te plaît Fitia, Anjara les attend. Acceptes-tu de les lui apporter ?"
+		  }
+		]
+	  }
+	]
+  },
+
+  "bureau_depot_anjara": {
+	"nom": "Anjara",
+	"lignes": [
+	  {
+		"nom": "Anjara",
+		"texte": "Bonjour docteure Fitia ! Qu'est-ce qui t'amène au Bureau ?"
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Soatia m'a demandé de te les apporter : voici les fichiers des archives."
+	  },
+	  {
+		"nom": "Anjara",
+		"texte": "Oh, merci beaucoup ! Ce sont exactement les fichiers que j'attendais."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Je te les dépose sur ton bureau. Je dois encore rejoindre Chef Lova à la cafétéria."
+	  },
+	  {
+		"nom": "Anjara",
+		"texte": "Merci Fitia ! Tu peux y aller, et bon courage pour la suite !"
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Avec plaisir Anjara, à tout à l'heure !"
+	  }
+	]
+  },
+
+  "archives_echec_soatia": {
+	"nom": "Soatia",
+	"lignes": [
+	  {
+		"nom": "Soatia",
+		"texte": "Ce n'est pas grave, docteure Fitia. On apprend de ses erreurs."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "J'ai confondu certaines fiches. Je vais faire plus attention."
+	  },
+	  {
+		"nom": "Soatia",
+		"texte": "Rappelle-toi : seules les fiches OK doivent être tamponnées."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "D'accord, je vais bien vérifier les couleurs."
+	  },
+	  {
+		"nom": "Soatia",
+		"texte": "Tu peux recommencer quand tu veux !"
+	  }
+	]
+  },
+
+  "cafet_intro_lova": {
+	"nom": "Chef Lova",
+	"lignes": [
+	  {
+		"nom": "Chef Lova",
+		"texte": "Bienvenue à la cafétéria, docteure Fitia ! Nous t'avons préparé un pot d'adieu surprise."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Un pot d'adieu ? Vous avez organisé tout ça pour moi ?"
+	  },
+	  {
+		"nom": "Chef Lova",
+		"texte": "Bien sûr ! Toute l'équipe voulait te faire une surprise avant tes vacances."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "C'est vraiment gentil, merci à tous !"
+	  },
+	  {
+		"nom": "Chef Lova",
+		"texte": "Mais attention, la salle est pleine de collègues, de plateaux et d'invitations."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Oh là là ! Comment vais-je traverser tout ça ?"
+	  },
+	  {
+		"nom": "Chef Lova",
+		"texte": "Traverse la salle jusqu'à la sortie sans te faire attraper !"
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Très bien, je vais essayer. Souhaitez-moi bonne chance !"
+	  }
+	]
+  },
+
+  "cafet_echec_lova": {
+	"nom": "Chef Lova",
+	"lignes": [
+	  {
+		"nom": "Chef Lova",
+		"texte": "Oh non, docteure Fitia ! Tu t'es fait attraper dans la cafétéria."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Désolée Chef Lova, la salle était vraiment trop pleine..."
+	  },
+	  {
+		"nom": "Chef Lova",
+		"texte": "Ce n'est pas grave. Reprends ton souffle et réessaie, tu vas y arriver !"
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "D'accord, je vais réessayer."
+	  }
+	]
+  },
+
+  "cafet_fin_lova": {
+	"nom": "Chef Lova",
+	"lignes": [
+	  {
+		"nom": "Chef Lova",
+		"texte": "Tu as réussi à traverser la cafétéria ! Bravo, docteure Fitia."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Enfin ! J'ai cru que je n'arriverais jamais à sortir."
+	  },
+	  {
+		"nom": "Chef Lova",
+		"texte": "Tu as réussi toutes les épreuves de la journée."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Je n'aurais pas pu y arriver sans l'aide de mes collègues."
+	  },
+	  {
+		"nom": "Chef Lova",
+		"texte": "Nous voulions tous te remercier pour ton travail."
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Vous allez tous me manquer !"
+	  },
+	  {
+		"nom": "Chef Lova",
+		"texte": "Le pot d'adieu peut enfin commencer. Bonnes vacances !"
+	  },
+	  {
+		"nom": "Fitia",
+		"texte": "Merci à tous ! Je vous souhaite une excellente continuation !"
+	  }
+	],
+	"pose_drapeau": "fin_jeu",
+	"aller_scene": "res://scenes/ecran_fin.tscn"
+  }
+}

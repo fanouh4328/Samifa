@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://2omfkteoy02c"]
+
+[ext_resource type="Script" uid="uid://cppgckfsk26fg" path="res://scenes/menu/selection_minijeux.gd" id="1_4d6e5"]
+[ext_resource type="Texture2D" uid="uid://b3160kpk7ri4f" path="res://assets/images/Couloire.jpeg" id="2_ec108"]
+
+[node name="SelectionMinijeux" type="Node2D" unique_id=1270332085]
+
+[node name="SelectionMinijeux" type="Control" parent="." unique_id=1250859732]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_4d6e5")
+
+[node name="Couloire" type="Sprite2D" parent="." unique_id=1555116424]
+position = Vector2(637.99994, 361)
+scale = Vector2(0.9479165, 0.95238096)
+texture = ExtResource("2_ec108")

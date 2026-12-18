@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dlhp1i3pqxron"]
+
+[ext_resource type="Script" uid="uid://bxpvwgjeqb2i3" path="res://scripts/minijeu_tampon.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cc6a1krkyu3tf" path="res://assets/images/Table_Archive.jpeg" id="2_a32bf"]
+
+[node name="MinijeuTampon" type="Node2D" unique_id=1160854438]
+script = ExtResource("1")
+nom_minijeu = "tampon_fiches"
+
+[node name="TableArchive" type="Sprite2D" parent="." unique_id=1575693294]
+show_behind_parent = true
+position = Vector2(639.69794, 403.7265)
+scale = Vector2(1.4821144, 1.4821146)
+texture = ExtResource("2_a32bf")

@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://1iauu6k7nmb"]
+
+[ext_resource type="Script" uid="uid://b2vnjob8fdxon" path="res://scenes/carte.gd" id="1_cuy7g"]
+[ext_resource type="PackedScene" uid="uid://3kctj2cwtcql" path="res://scenes/joueur.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://cwrbbjstq4ynp" path="res://assets/images/Map-2.png" id="2_cuy7g"]
+[ext_resource type="PackedScene" uid="uid://cufsxvpjrar7m" path="res://scenes/sortie.tscn" id="3"]
+[ext_resource type="AudioStream" uid="uid://k0frq27thdho" path="res://assets/sons/353206__rhodesmas__intro-01.wav" id="4_datav"]
+
+[node name="Carte" type="Node2D" unique_id=645313312]
+script = ExtResource("1_cuy7g")
+
+[node name="Map2" type="Sprite2D" parent="." unique_id=662413862]
+position = Vector2(643.3334, 362.49997)
+scale = Vector2(0.9537036, 0.9537037)
+texture = ExtResource("2_cuy7g")
+
+[node name="Depart" type="Marker2D" parent="." unique_id=1767203538]
+position = Vector2(109, 475)
+
+[node name="DepuisBureau" type="Marker2D" parent="." unique_id=1034198795]
+position = Vector2(234, 458)
+
+[node name="DepuisArchives" type="Marker2D" parent="." unique_id=1993442268]
+position = Vector2(641, 469)
+
+[node name="DepuisCafeteria" type="Marker2D" parent="." unique_id=1602047473]
+position = Vector2(1051, 463)
+
+[node name="SortieBureau" parent="." unique_id=657600707 instance=ExtResource("3")]
+visible = false
+position = Vector2(241, 461)
+destination = "res://scenes/lieu_1_bureau.tscn"
+libelle = "Bureau"
+message_bloque = "Le Bureau t'attend."
+taille = Vector2(220, 150)
+
+[node name="Forme3" type="CollisionShape2D" parent="SortieBureau" unique_id=688540582]
+
+[node name="SortieArchives" parent="." unique_id=954908713 instance=ExtResource("3")]
+visible = false
+position = Vector2(654, 464)
+destination = "res://scenes/lieu_2_archives.tscn"
+libelle = "Archives"
+drapeau_requis = "minijeu_tri_dossiers_reussi"
+message_bloque = "Il faut d'abord aider Anjara au Bureau."
+taille = Vector2(220, 150)
+
+[node name="Forme3" type="CollisionShape2D" parent="SortieArchives" unique_id=1294035325]
+
+[node name="SortieCafeteria" parent="." unique_id=1222312811 instance=ExtResource("3")]
+visible = false
+position = Vector2(1066, 462)
+destination = "res://scenes/lieu_3_cafeteria.tscn"
+libelle = "Cafétéria"
+drapeau_requis = "minijeu_tampon_fiches_reussi"
+message_bloque = "Il faut d'abord réussir le défi des Archives."
+taille = Vector2(220, 150)
+
+[node name="Forme3" type="CollisionShape2D" parent="SortieCafeteria" unique_id=51794668]
+
+[node name="Joueur" parent="." unique_id=704408831 instance=ExtResource("2")]
+position = Vector2(87, 430)
+
+[node name="SonVictoire" type="AudioStreamPlayer" parent="Joueur" unique_id=904869722]
+stream = ExtResource("4_datav")

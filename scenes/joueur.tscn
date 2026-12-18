@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://3kctj2cwtcql"]
+
+[ext_resource type="Script" uid="uid://gbpte6u0bdnn" path="res://scripts/joueur.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://p0sxwn3ilgjm" path="res://assets/images/Dr.Fitia.png" id="2_uj1k6"]
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 16.0
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 60.0
+
+[node name="Joueur" type="CharacterBody2D" unique_id=1480266967]
+script = ExtResource("1")
+
+[node name="Dr_fitia" type="Sprite2D" parent="." unique_id=234324286]
+position = Vector2(0.9999981, -0.9999981)
+scale = Vector2(1.0249999, 0.76198626)
+texture = ExtResource("2_uj1k6")
+
+[node name="Forme" type="CollisionShape2D" parent="." unique_id=960563887]
+visible = false
+shape = SubResource("1")
+
+[node name="ZoneInteraction" type="Area2D" parent="." unique_id=1544252282]
+
+[node name="Forme" type="CollisionShape2D" parent="ZoneInteraction" unique_id=182432170]
+visible = false
+shape = SubResource("2")

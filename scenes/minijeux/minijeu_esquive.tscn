@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dlkiv7vx87p6d"]
+
+[ext_resource type="Script" uid="uid://bhyvk2ppkw6uu" path="res://scripts/minijeu_esquive.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bwarucfkbcel4" path="res://assets/images/Cafétéria.jpeg" id="2_6xc8e"]
+
+[node name="MinijeuEsquive" type="Node2D" unique_id=634561358]
+script = ExtResource("1")
+nom_minijeu = "esquive_pot"
+
+[node name="Cafétéria" type="Sprite2D" parent="." unique_id=87286155]
+show_behind_parent = true
+oversampling_with_scale = 2
+position = Vector2(639, 350.5)
+scale = Vector2(1.111111, 1.6354167)
+texture = ExtResource("2_6xc8e")

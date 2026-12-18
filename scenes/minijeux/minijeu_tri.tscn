@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d26vhqtem6tek"]
+
+[ext_resource type="Script" uid="uid://dlxq4ay2nbm3p" path="res://scripts/minijeu_tri.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://n0qjtkia82hb" path="res://assets/images/Table_Bureau.jpeg" id="2_mylkg"]
+
+[node name="MinijeuTri" type="Node2D" unique_id=215450839]
+script = ExtResource("1")
+nom_minijeu = "tri_dossiers"
+
+[node name="TableBureau" type="Sprite2D" parent="." unique_id=726151983]
+show_behind_parent = true
+position = Vector2(640, 398)
+scale = Vector2(1.654568, 1.6545682)
+texture = ExtResource("2_mylkg")

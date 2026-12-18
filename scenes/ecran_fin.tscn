@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cbjdwvl1tt0fp"]
+
+[ext_resource type="Script" uid="uid://dxvmyovni3h4a" path="res://scripts/ecran_fin.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cm5xei87sfbko" path="res://assets/images/Fin_du_jeu_et_départ_en_vacance.jpeg" id="2_5dvx6"]
+
+[node name="EcranFin" type="Node2D" unique_id=1754052428]
+script = ExtResource("1")
+
+[node name="FinDuJeuEtDépartEnVacance" type="Sprite2D" parent="." unique_id=766838151]
+position = Vector2(641, 373.5)
+scale = Vector2(0.9605655, 0.9880953)
+texture = ExtResource("2_5dvx6")

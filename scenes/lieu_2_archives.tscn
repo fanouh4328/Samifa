@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://ct10v0f6ymvh1"]
+
+[ext_resource type="Script" uid="uid://diee2iq7d7s6v" path="res://scripts/lieu.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://3kctj2cwtcql" path="res://scenes/joueur.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://b1cq5ujc8jeb8" path="res://assets/images/Archive.jpeg" id="2_qca4d"]
+[ext_resource type="PackedScene" uid="uid://bd4gktl3ux0t3" path="res://scenes/pnj.tscn" id="3"]
+[ext_resource type="Script" uid="uid://bd5bh7isatm30" path="res://scripts/sortie.gd" id="3_baqls"]
+[ext_resource type="PackedScene" path="res://scenes/borne.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://bqqrxvqeha5l" path="res://scenes/minijeux/minijeu_tampon_perdu.tscn" id="6_rech"]
+
+[node name="LieuArchives" type="Node2D" unique_id=2021011120]
+script = ExtResource("1")
+nom_lieu = "archives"
+titre = "La Salle des archives"
+couleur_fond = Color(0.839, 0.918, 0.949, 1)
+dialogue_succes = "archives_succes_soatia"
+dialogue_choix_succes = "archives_choix_anjara"
+repere_retour_carte = "DepuisArchives"
+minijeu_scene = "res://scenes/minijeux/minijeu_tampon.tscn"
+minijeu_nom = "tampon_fiches"
+
+[node name="Archive" type="Sprite2D" parent="." unique_id=1640106647]
+position = Vector2(641.00006, 353.50003)
+scale = Vector2(1.4907408, 0.7630209)
+texture = ExtResource("2_qca4d")
+
+[node name="Depart" type="Marker2D" parent="." unique_id=285207353]
+position = Vector2(992, 461)
+
+[node name="Retour" type="Area2D" parent="." unique_id=89068514]
+visible = false
+position = Vector2(1165, 380)
+script = ExtResource("3_baqls")
+destination = "res://scenes/carte.tscn"
+point_arrivee = "DepuisArchives"
+libelle = "Retour à la carte"
+drapeau_requis = "archives_succes_soatia_vu"
+taille = Vector2(260, 90)
+
+[node name="Forme2" type="CollisionShape2D" parent="Retour" unique_id=1532970253]
+visible = false
+
+[node name="PnjSoatia" parent="." unique_id=519516969 instance=ExtResource("3")]
+position = Vector2(275, 517)
+nom_affiche = "Soatia"
+dialogue_id = "archives_intro_soatia"
+dialogue_apres = "archives_succes_soatia"
+dialogue_echec = "archives_echec_soatia"
+drapeau_apres = "minijeu_tampon_fiches_reussi"
+couleur = Color(0.18, 0.525, 0.671, 1)
+minijeu_scene = "res://scenes/minijeux/minijeu_tampon.tscn"
+minijeu_nom = "tampon_fiches"
+minijeu_avant_scene = "res://scenes/minijeux/minijeu_tampon_perdu.tscn"
+minijeu_avant_nom = "tampon_perdu"
+dialogue_avant_echec = "archives_echec_tampon_perdu"
+
+[node name="Borne" parent="." unique_id=1338672570 instance=ExtResource("5")]
+visible = false
+position = Vector2(920, 300)
+libelle = "Défi"
+
+[node name="Joueur" parent="." unique_id=2087530313 instance=ExtResource("2")]
+position = Vector2(950, 408)
+
+[node name="RechercheTampon" parent="." unique_id=1713026306 instance=ExtResource("6_rech")]
