@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://dhb500e2xmsvl"]
+
+[ext_resource type="Script" uid="uid://diee2iq7d7s6v" path="res://scripts/lieu.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/joueur.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/pnj.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/sortie.tscn" id="4"]
+
+[node name="LieuCafeteria" type="Node2D" unique_id=1238404461]
+script = ExtResource("1")
+nom_lieu = "cafeteria"
+titre = "La Cafétéria"
+couleur_fond = Color(0.976, 0.929, 0.847, 1)
+minijeu_scene = "res://scenes/minijeux/minijeu_esquive.tscn"
+minijeu_nom = "esquive_pot"
+dialogue_succes = "cafet_fin_lova"
+
+[node name="Depart" type="Marker2D" parent="." unique_id=1287490062]
+position = Vector2(640, 540)
+
+[node name="Retour" parent="." unique_id=322449628 instance=ExtResource("4")]
+position = Vector2(640, 664)
+destination = "res://scenes/carte.tscn"
+point_arrivee = "DepuisCafeteria"
+libelle = "Retour à la carte"
+taille = Vector2(260, 90)
+
+[node name="PnjLova" parent="." unique_id=697632418 instance=ExtResource("3")]
+position = Vector2(380, 300)
+nom_affiche = "Chef Lova"
+dialogue_id = "cafet_intro_lova"
+dialogue_apres = "cafet_fin_lova"
+drapeau_apres = "minijeu_esquive_pot_reussi"
+couleur = Color(0.478, 0.306, 0.671, 1)
+minijeu_scene = "res://scenes/minijeux/minijeu_esquive.tscn"
+minijeu_nom = "esquive_pot"
+
+[node name="Joueur" parent="." unique_id=924667998 instance=ExtResource("2")]
+position = Vector2(640, 540)

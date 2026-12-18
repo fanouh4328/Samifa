@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://1iauu6k7nmb"]
+
+[ext_resource type="Script" uid="uid://diee2iq7d7s6v" path="res://scripts/lieu.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/joueur.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/sortie.tscn" id="3"]
+
+[node name="Carte" type="Node2D" unique_id=645313312]
+script = ExtResource("1")
+nom_lieu = "carte"
+titre = "La carte"
+couleur_fond = Color(0.953, 0.937, 0.902, 1)
+dialogue_arrivee = "carte_intro"
+
+[node name="Depart" type="Marker2D" parent="." unique_id=1767203538]
+position = Vector2(640, 600)
+
+[node name="DepuisBureau" type="Marker2D" parent="." unique_id=1034198795]
+position = Vector2(260, 400)
+
+[node name="DepuisArchives" type="Marker2D" parent="." unique_id=1993442268]
+position = Vector2(640, 400)
+
+[node name="DepuisCafeteria" type="Marker2D" parent="." unique_id=1602047473]
+position = Vector2(1020, 400)
+
+[node name="SortieBureau" parent="." unique_id=657600707 instance=ExtResource("3")]
+position = Vector2(260, 230)
+destination = "res://scenes/lieu_1_bureau.tscn"
+libelle = "Bureau"
+message_bloque = "Le Bureau t'attend."
+taille = Vector2(220, 150)
+
+[node name="Forme2" type="CollisionShape2D" parent="SortieBureau" unique_id=688540582]
+
+[node name="SortieArchives" parent="." unique_id=954908713 instance=ExtResource("3")]
+position = Vector2(640, 230)
+destination = "res://scenes/lieu_2_archives.tscn"
+libelle = "Archives"
+drapeau_requis = "minijeu_tri_dossiers_reussi"
+message_bloque = "Il faut d'abord aider Anjara au Bureau."
+taille = Vector2(220, 150)
+
+[node name="Forme2" type="CollisionShape2D" parent="SortieArchives" unique_id=1294035325]
+
+[node name="SortieCafeteria" parent="." unique_id=1222312811 instance=ExtResource("3")]
+position = Vector2(1020, 230)
+destination = "res://scenes/lieu_3_cafeteria.tscn"
+libelle = "Cafétéria"
+drapeau_requis = "minijeu_tampon_fiches_reussi"
+message_bloque = "Il faut d'abord aider Soatia aux Archives."
+taille = Vector2(220, 150)
+
+[node name="Forme2" type="CollisionShape2D" parent="SortieCafeteria" unique_id=51794668]
+
+[node name="Joueur" parent="." unique_id=704408831 instance=ExtResource("2")]
+position = Vector2(640, 600)

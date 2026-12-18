@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://b0crlilag8fso"]
+
+[ext_resource type="Script" uid="uid://diee2iq7d7s6v" path="res://scripts/lieu.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/joueur.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/pnj.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/sortie.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/borne.tscn" id="5"]
+[ext_resource type="Script" uid="uid://bd5bh7isatm30" path="res://scripts/sortie.gd" id="6_cxm4h"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ggctw"]
+
+[node name="LieuBureau" type="Node2D" unique_id=75551974]
+script = ExtResource("1")
+nom_lieu = "bureau"
+titre = "Le Bureau"
+couleur_fond = Color(0.972549, 0.9764706, 0.98039216, 1)
+minijeu_scene = "res://scenes/minijeux/minijeu_tri.tscn"
+minijeu_nom = "tri_dossiers"
+dialogue_succes = "bureau_succes_anjara"
+
+[node name="Depart" type="Marker2D" parent="." unique_id=210872091]
+position = Vector2(640, 540)
+
+[node name="AncienRetour" parent="." unique_id=985189395 groups=["joueur"] instance=ExtResource("4")]
+position = Vector2(640, 664)
+destination = "res://scenes/lieu_2_archives.tscn"
+libelle = "Retour à la carte"
+drapeau_requis = "minijeu_tri_dossiers_reussi"
+taille = Vector2(260, 90)
+
+[node name="Forme2" type="CollisionShape2D" parent="AncienRetour" unique_id=1379825716]
+
+[node name="PnjAnjara" parent="." unique_id=1699677260 instance=ExtResource("3")]
+position = Vector2(380, 300)
+nom_affiche = "Anjara"
+dialogue_id = "bureau_intro_anjara"
+dialogue_apres = "bureau_succes_anjara"
+dialogue_echec = "bureau_echec_anjara"
+drapeau_apres = "minijeu_tri_dossiers_reussi"
+couleur = Color(0.894, 0.341, 0.18, 1)
+minijeu_scene = "res://scenes/minijeux/minijeu_tri.tscn"
+minijeu_nom = "tri_dossiers"
+
+[node name="Borne" parent="." unique_id=96084728 instance=ExtResource("5")]
+visible = false
+position = Vector2(920, 300)
+monitoring = false
+libelle = "Défi"
+
+[node name="Joueur" parent="." unique_id=250013339 groups=["joueur"] instance=ExtResource("2")]
+position = Vector2(640, 540)
+
+[node name="PorteArchives" type="Area2D" parent="." unique_id=1838221477]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PorteArchives" unique_id=993186162]
+shape = SubResource("RectangleShape2D_ggctw")
+
+[node name="Retour" type="Area2D" parent="." unique_id=1443685328]
+position = Vector2(640, 664)
+script = ExtResource("6_cxm4h")
+destination = "res://scenes/lieu_2_archives.tscn"
+drapeau_requis = "minijeu_tri_dossiers_reussi"
+
+[node name="Forme2" type="CollisionShape2D" parent="Retour" unique_id=1192862202]
