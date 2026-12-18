@@ -1,0 +1,74 @@
+{
+  "carte_intro": {
+	"nom": "Narrateur",
+	"lignes": [
+	  "Bienvenue ! Trois lieux t'attendent : le Bureau, les Archives et la Cafétéria.",
+	  "Déplace-toi avec les flèches ou ZQSD. Appuie sur E pour parler ou agir.",
+      "Commence par le Bureau."
+	]
+  },
+  "bureau_intro_anjara": {
+	"nom": "Anjara",
+	"lignes": [
+		"Bonjour, docteure Fitia ! Avant de partir en vacances, j'aurais besoin de ton aide.",
+		"Ces dossiers sont mélangés. Certains doivent aller aux Archives, les autres dans la pile Urgent.",
+        "Peux-tu m'aider à les classer correctement ?"
+	]
+  },
+  "bureau_succes_anjara": {
+	"nom": "Anjara",
+	"lignes": [
+		"Merci beaucoup, docteure Fitia ! Grâce à toi, tous les dossiers sont maintenant bien classés.",
+        "Tu m'as vraiment rendu service. Bon courage pour la suite de ta garde !"
+	]
+  },
+  "bureau_echec_anjara": {
+	"nom": "Anjara",
+	"lignes": [
+		"Ce n'est pas grave, docteure Fitia. Le tri dans l'urgence n'est jamais facile.",
+		"Reprenons calmement : les Archives à gauche, les Urgent à droite.",
+        "Tu peux réessayer quand tu veux."
+	]
+  },
+  "archives_intro_soatia": {
+	"nom": "Soatia",
+	"lignes": [
+		"Bienvenue dans la salle des archives, docteure Fitia. Ici, chaque fiche compte.",
+		"Certaines fiches sont OK (vertes), d'autres sont fausses (rouges) : ne tamponne que les fiches OK.",
+		"Tu te sens prête à vérifier les fiches ?"
+	]
+  },
+  "archives_succes_soatia": {
+	"nom": "Soatia",
+	"lignes": [
+		"Parfait ! Tu as tamponné assez de fiches OK, sans trop d'erreurs.",
+		"L'accès à la cafétéria est ouvert. Bon courage pour la suite !"
+	],
+	"pose_drapeau": "archives_succes_soatia_vu"
+  },
+  "archives_echec_soatia": {
+	"nom": "Soatia",
+	"lignes": [
+		"Ce n'est pas grave, docteure Fitia. On apprend de ses erreurs.",
+		"Rappelle-toi : seulement les fiches OK se tamponnent.",
+		"Tu peux recommencer quand tu veux."
+	]
+  },
+  "cafet_intro_lova": {
+	"nom": "Chef Lova",
+	"lignes": [
+		"Bienvenue à la cafétéria, docteure Fitia ! Nous t'avons préparé un pot d'adieu surprise.",
+		"Mais la salle est pleine : collègues, plateaux et invitations vont te barrer le chemin.",
+		"Traverse la salle jusqu'à la sortie sans te faire attraper !"
+	]
+  },
+  "cafet_fin_lova": {
+	"nom": "Chef Lova",
+	"lignes": [
+		"Tu as réussi à traverser la cafétéria ! Bravo, docteure Fitia.",
+		"Le pot d'adieu peut enfin commencer. Bonnes vacances !"
+	],
+	"pose_drapeau": "fin_jeu",
+	"aller_scene": "res://scenes/ecran_fin.tscn"
+  }
+}
