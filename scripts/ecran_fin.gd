@@ -14,10 +14,6 @@ func _draw() -> void:
 
 func _ready() -> void:
 	RenderingServer.set_default_clear_color(Color("FBEFD9"))
-
-	# Son de victoire finale : tous les mini-jeux sont terminés.
-	Assets.jouer_son("Victory")
-
 	Assets.jouer_musique("ecran_fin")
 
 	var couche := CanvasLayer.new()
@@ -28,7 +24,6 @@ func _ready() -> void:
 	titre.position = Vector2(0, 170)
 	titre.size = Vector2(1280, 90)
 	titre.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	titre.add_theme_font_override("font", Assets.police("titre"))
 	titre.add_theme_font_size_override("font_size", 64)
 	titre.add_theme_color_override("font_color", Color("222E76"))
 	couche.add_child(titre)
@@ -38,16 +33,14 @@ func _ready() -> void:
 	sous_titre.position = Vector2(140, 290)
 	sous_titre.size = Vector2(1000, 110)
 	sous_titre.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	sous_titre.add_theme_font_override("font", Assets.police("texte"))
 	sous_titre.add_theme_font_size_override("font_size", 28)
 	sous_titre.add_theme_color_override("font_color", Color("222E76"))
 	couche.add_child(sous_titre)
 
 	var bouton := Button.new()
 	bouton.text = "REJOUER"
-	bouton.position = Vector2(520, 550)
+	bouton.position = Vector2(520, 460)
 	bouton.size = Vector2(240, 70)
-	bouton.add_theme_font_override("font", Assets.police("titre"))
 	bouton.add_theme_font_size_override("font_size", 28)
 	bouton.pressed.connect(_rejouer)
 	couche.add_child(bouton)
